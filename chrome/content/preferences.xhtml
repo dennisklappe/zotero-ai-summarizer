@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<!DOCTYPE window SYSTEM "chrome://zotero-ai-summarizer/locale/ai-summarizer.dtd">
+<window xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"
+        xmlns:html="http://www.w3.org/1999/xhtml"
+        id="zotero-ai-summarizer-prefs"
+        title="AI Summarizer Preferences"
+        width="500"
+        height="200">
+    
+    <vbox flex="1" style="padding: 20px;">
+        <label value="OpenAI API Key:" />
+        <textbox id="openai-api-key-textbox" 
+                 preference="pref-openai-api-key" 
+                 type="password"
+                 style="margin-bottom: 10px;" />
+        
+        <description style="margin-top: 10px;">
+            Get your API key from https://platform.openai.com/api-keys
+        </description>
+        
+        <hbox pack="end" style="margin-top: 20px;">
+            <button label="Cancel" oncommand="window.close();" />
+            <button label="OK" oncommand="savePreferences(); window.close();" />
+        </hbox>
+    </vbox>
+    
+    <preferences>
+        <preference id="pref-openai-api-key" 
+                    name="extensions.zotero-ai-summarizer.openai-api-key" 
+                    type="string" />
+    </preferences>
+    
+    <script>
+        function savePreferences() {
+            const textbox = document.getElementById('openai-api-key-textbox');
+            Zotero.Prefs.set('extensions.zotero-ai-summarizer.openai-api-key', textbox.value);
+        }
+        
+        window.addEventListener('load', () => {
+            const textbox = document.getElementById('openai-api-key-textbox');
+            textbox.value = Zotero.Prefs.get('extensions.zotero-ai-summarizer.openai-api-key') || '';
+        });
+    </script>
+</window>

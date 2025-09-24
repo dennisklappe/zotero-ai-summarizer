@@ -1,0 +1,1 @@
+pref("extensions.zotero-ai-summarizer.openai-api-key", "");

@@ -1,0 +1,3 @@
+<!ENTITY aiSummarizer.preferences.title "AI Summarizer Preferences">
+<!ENTITY aiSummarizer.preferences.apikey "OpenAI API Key:">
+<!ENTITY aiSummarizer.preferences.description "Get your API key from https://platform.openai.com/api-keys"

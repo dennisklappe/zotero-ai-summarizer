@@ -1,0 +1,13 @@
+{
+  "name": "zotero-ai-summarizer",
+  "version": "1.0.0",
+  "description": "AI-powered article summarization for Zotero",
+  "main": "bootstrap.js",
+  "scripts": {
+    "build": "node build.js",
+    "package": "npm run build && cd build && zip -r ../zotero-ai-summarizer.xpi *"
+  },
+  "keywords": ["zotero", "plugin", "ai", "summarization", "openai"],
+  "author": "Dennis Klappe",
+  "license": "MIT"
+}

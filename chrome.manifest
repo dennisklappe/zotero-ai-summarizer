@@ -1,0 +1,4 @@
+content	zotero-ai-summarizer	chrome/content/
+locale	zotero-ai-summarizer	en-US	chrome/locale/en-US/
+
+overlay	chrome://zotero/content/zoteroPane.xhtml	chrome://zotero-ai-summarizer/content/overlay.xhtml
